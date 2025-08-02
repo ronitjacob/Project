@@ -14,3 +14,41 @@ html,body{
   width: 100%;
   background-color: white;
 }
+#nav{
+  height: 100px;
+  width: 100%;
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 30px;
+  padding: 0 30px;
+}
+
+nav h4{
+  font-size: 20px;
+  font-weight: 600;
+}
+
+#nav i{
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  padding: 10px;
+  font-weight: 500;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#center{
+
+  width: 100%;
+  padding: 40px 80px;
+}
+
+#center h1{
+  font-size: 80px;
+  font-weight: 500;
+  color: black;
+  line-height: 90px;
+}
