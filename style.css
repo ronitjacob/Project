@@ -23,7 +23,14 @@ html,body{
   justify-content: flex-end;
   gap: 30px;
   padding: 0 30px;
+  cursor: pointer;
 }
+
+/* #nav:hover h4{
+  background-color: gainsboro;
+  text-decoration: dashed;
+
+} */
 
 nav h4{
   font-size: 20px;
@@ -51,4 +58,61 @@ nav h4{
   font-weight: 500;
   color: black;
   line-height: 90px;
+}
+
+#center-in{
+  height: 200px;
+  /* background-color: red; */
+  width: 100%;
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#center-in p{
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 35px;
+}
+
+#right{
+  width: 20%;
+}
+.elem{
+  /* margin: 5px; */
+  padding: 20px 0;
+  border-top: 2px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.elem i {
+  font-size: 25px;
+  font-weight: 500;
+  opacity: 0;
+}
+.elem a{
+  color: black;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.elem:hover i{
+  opacity: 1;
+}
+.elem:hover a{
+  background-color: gainsboro;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+#bottom{
+  height: 50%;
+  width: 100%;
+  background-color: red;
+  background-image: url(https://images.unsplash.com/photo-1753752171812-bab53762750e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDM3fHRvd0paRnNrcEdnfHxlbnwwfHx8fHw%3D);
+  background-size: cover;
+  background-position: 0 50%;
 }
